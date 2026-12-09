@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Anti-BonziWORLD Agency</title>
+  <meta name="description" content="This is the Anti-BonziWORLD Agency.">
+  <meta name="keywords" content="BonziWORLD, BonziBUDDY, Chat, Windows XP">
+</head>
+<style>
+  body {
+    color: white;
+    font-family: Tahoma, monospace;
+    background-color: black;
+  }
+
+  .textAlign {
+    text-align: center;
+  }
+
+  .spin {
+    transform-box: view-box;
+    transform-origin: 100px 100px;
+    animation: spin 8s linear infinite;
+  }
+
+  @keyframes spin {
+    to { transform: rotate(-360deg); }
+  }
+
+  .row {
+    display: flex;
+    width: fit-content;
+    margin-inline: auto;
+    align-items: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+}
+</style>
+<body>
+  <div class="row textAlign">
+  <svg viewBox="0 0 200 200" width="100" height="100">
+  <defs>
+    <path id="circlePath" d="M 100,100 m -75,0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0" />
+  </defs>
+  <image href="/image.png" x="30" y="30" width="140" height="140" preserveAspectRatio="xMidYMid slice" clip-path="url(#imageClip)"/>
+  <g class="spin">
+  <text font-size="16.5" fill="#FFF">
+    <textPath href="#circlePath" lengthAdjust="spacing">Anti-BonziWORLD Agency. We do not allow Bonzis to roam free.</textPath>
+  </text>
+  </g>
+</svg><h1>Anti-BonziWORLD Agency</h1>
+</div>
+<div class="textAlign">
+  <p>Hello. We are the Anti-BonziWORLD Agency.</p>
+  <br>
+  <p>We like to be anonymous.</p>
+  <br>
+  <p>You can go to <a href="/operations.html">/operations.html</a> or <a href="/intelligence.html">/intelligence.html</a></p>
+  <p>We only post UNCLASSIFIED intelligence.</p>
+</div>
+</body>
+</html>
